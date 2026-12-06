@@ -13,10 +13,16 @@
     font-family: 'Poppins', sans-serif;
 }
 
+html {
+    scroll-behavior: smooth; /* Makes clicking navbar links scroll smoothly */
+}
+
 body {
     background-color: var(--bg-color);
     color: var(--text-color);
     line-height: 1.6;
+    /* THIS FIXES THE DOUBLE TAP ZOOM ON IPHONE */
+    touch-action: manipulation; 
 }
 
 /* --- NAVIGATION BAR --- */
@@ -138,6 +144,12 @@ body {
     border-radius: 10px;
     margin-bottom: 15px;
     border: 1px solid #e0e0e0; /* Subtle border around your screenshots */
+    transition: transform 0.3s ease;
+}
+
+/* A cool hover effect for your projects */
+.work-card:hover img {
+    transform: scale(1.02);
 }
 
 .date {
