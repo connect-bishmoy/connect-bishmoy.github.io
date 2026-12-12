@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+       <loc>https://bishmoy.site/</loc>
+       <lastmod>2026-12-12T19:43:38+00:00</lastmod>
+       <priority>1.0000</priority>
+  </url>
+  <url>
+       <loc>https://bishmoy.site/resume.pdf</loc>
+       <lastmod>2026-12-12T19:43:38+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://bishmoy.site/College-Project/</loc>
+       <lastmod>2026-12-11T16:05:03+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://bishmoy.site/handwritting-notes/</loc>
+       <lastmod>2026-12-11T18:56:57+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://bishmoy.site/Quiz-Master/</loc>
+       <lastmod>2026-12-11T19:22:45+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://bishmoy.site/AttendWise/</loc>
+       <lastmod>2026-12-11T19:37:52+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+</urlset>
